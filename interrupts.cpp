@@ -32,7 +32,7 @@ int main(int argc, char** argv) {
         /******************ADD YOUR SIMULATION CODE HERE*************************/
         
         if (activity == "CPU") { // to simulate a CPU burst
-            execution += std::to_string(current_time) + ", " + std::to_string(duration_intr) + ", CPU burst";
+            execution += std::to_string(current_time) + ", " + std::to_string(duration_intr) + ", CPU burst" + "\n";
             current_time += duration_intr;
         }
 
