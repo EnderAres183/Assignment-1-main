@@ -1,0 +1,67 @@
+0, 40, CPU burst
+40, 200, SYSCALL to device 7
+240, 1, switch to kernel mode
+241, 10, context saved
+251, 1, find vector 7 in memory position 0x000E
+252, 1, load address 0X00BD into the PC
+253, 200, ISR execution for device 7
+453, 1, IRET
+454, 20, CPU burst
+474, 200, SYSCALL to device 12
+674, 1, switch to kernel mode
+675, 10, context saved
+685, 1, find vector 12 in memory position 0x0018
+686, 1, load address 0X03B9 into the PC
+687, 200, ISR execution for device 12
+887, 1, IRET
+888, 35, CPU burst
+923, 200, SYSCALL to device 20
+1123, 1, switch to kernel mode
+1124, 10, context saved
+1134, 1, find vector 20 in memory position 0x0028
+1135, 1, load address 0X07B7 into the PC
+1136, 200, ISR execution for device 20
+1336, 1, IRET
+1337, 50, CPU burst
+1387, 25, CPU burst
+1412, 200, SYSCALL to device 7
+1612, 1, switch to kernel mode
+1613, 10, context saved
+1623, 1, find vector 7 in memory position 0x000E
+1624, 1, load address 0X00BD into the PC
+1625, 200, ISR execution for device 7
+1825, 1, IRET
+1826, 30, CPU burst
+1856, 200, SYSCALL to device 12
+2056, 1, switch to kernel mode
+2057, 10, context saved
+2067, 1, find vector 12 in memory position 0x0018
+2068, 1, load address 0X03B9 into the PC
+2069, 200, ISR execution for device 12
+2269, 1, IRET
+2270, 15, CPU burst
+2285, 200, SYSCALL to device 20
+2485, 1, switch to kernel mode
+2486, 10, context saved
+2496, 1, find vector 20 in memory position 0x0028
+2497, 1, load address 0X07B7 into the PC
+2498, 200, ISR execution for device 20
+2698, 1, IRET
+2699, 45, CPU burst
+2744, 10, CPU burst
+2754, 200, SYSCALL to device 7
+2954, 1, switch to kernel mode
+2955, 10, context saved
+2965, 1, find vector 7 in memory position 0x000E
+2966, 1, load address 0X00BD into the PC
+2967, 200, ISR execution for device 7
+3167, 1, IRET
+3168, 60, CPU burst
+3228, 200, SYSCALL to device 12
+3428, 20, CPU burst
+3448, 1, switch to kernel mode
+3449, 10, context saved
+3459, 1, find vector 12 in memory position 0x0018
+3460, 1, load address 0X03B9 into the PC
+3461, 200, ISR execution for device 12
+3661, 1, IRET

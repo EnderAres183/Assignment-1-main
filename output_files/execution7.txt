@@ -1,0 +1,46 @@
+0, 75, CPU burst
+75, 80, SYSCALL to device 5
+155, 84, CPU burst
+239, 1, switch to kernel mode
+240, 20, context saved
+260, 1, find vector 5 in memory position 0x000A
+261, 1, load address 0X048B into the PC
+262, 80, ISR execution for device 5
+342, 1, IRET
+343, 22, CPU burst
+365, 80, SYSCALL to device 10
+445, 80, CPU burst
+525, 1, switch to kernel mode
+526, 20, context saved
+546, 1, find vector 10 in memory position 0x0014
+547, 1, load address 0X07B0 into the PC
+548, 80, ISR execution for device 10
+628, 1, IRET
+629, 79, CPU burst
+708, 80, SYSCALL to device 6
+788, 68, CPU burst
+856, 1, switch to kernel mode
+857, 20, context saved
+877, 1, find vector 6 in memory position 0x000C
+878, 1, load address 0X0639 into the PC
+879, 80, ISR execution for device 6
+959, 1, IRET
+960, 71, CPU burst
+1031, 80, SYSCALL to device 4
+1111, 97, CPU burst
+1208, 1, switch to kernel mode
+1209, 20, context saved
+1229, 1, find vector 4 in memory position 0x0008
+1230, 1, load address 0X0292 into the PC
+1231, 80, ISR execution for device 4
+1311, 1, IRET
+1312, 84, CPU burst
+1396, 80, SYSCALL to device 7
+1476, 38, CPU burst
+1514, 1, switch to kernel mode
+1515, 20, context saved
+1535, 1, find vector 7 in memory position 0x000E
+1536, 1, load address 0X00BD into the PC
+1537, 80, ISR execution for device 7
+1617, 1, IRET
+1618, 90, CPU burst

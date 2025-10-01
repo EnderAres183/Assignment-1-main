@@ -21,7 +21,8 @@ int main(int argc, char** argv) {
     /******************ADD YOUR VARIABLES HERE*************************/
 
     int current_time = 0; // to keep track of time
-    int context_save_time = 10; // to save time
+    const int context_save_time = 10; // to save time
+    const int ISR_time = 160; // time to complete the ISR activity
 
     /******************************************************************/
 
@@ -38,11 +39,12 @@ int main(int argc, char** argv) {
 
         else if (activity == "SYSCALL") { //to start an IO operation on a given device
             int device = duration_intr;
-            int io_delay = delays.at(device);
+            // int device_execution_time = delays.at(device);
+	    int device_execution_time = ISR_time;
 
-            execution += std::to_string(current_time) + ", " + std::to_string(io_delay) + ", SYSCALL to device " + std::to_string(device) + "\n";
+            execution += std::to_string(current_time) + ", " + std::to_string(device_execution_time) + ", SYSCALL to device " + std::to_string(device) + "\n";
 
-            current_time += io_delay;
+            current_time += device_execution_time;
 
         }
 
@@ -52,9 +54,10 @@ int main(int argc, char** argv) {
             execution += boilerplate_steps;
             current_time = updated_time;
 
-            int device_execute_time = delays.at(device); //time it takes is gathered from table
-            execution += std::to_string(current_time) + ", " + std::to_string(device_execute_time) + ", ISR execution for device " + std::to_string(device) + "\n";
-            current_time += device_execute_time;
+            // int device_execute_time = delays.at(device); //time it takes is gathered from table
+	    int device_execution_time = ISR_time;
+            execution += std::to_string(current_time) + ", " + std::to_string(device_execution_time) + ", ISR execution for device " + std::to_string(device) + "\n";
+            current_time += device_execution_time;
 
             execution += std::to_string(current_time) + ", 1, IRET\n"; // returning from interupt
             current_time += 1;
